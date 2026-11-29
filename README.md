@@ -1,6 +1,8 @@
 # 📚 Ebook Explainer (macOS)
 
 [![License: MIT](https://img.shields.io/github/license/rajumuke-dev/ebook-explainer)](LICENSE) [![Platform](https://img.shields.io/badge/platform-macOS-lightgrey)](#) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Stars](https://img.shields.io/github/stars/rajumuke-dev/ebook-explainer?style=social)](https://github.com/rajumuke-dev/ebook-explainer)
+[![Forks](https://img.shields.io/github/forks/rajumuke-dev/ebook-explainer)](https://github.com/rajumuke-dev/ebook-explainer/network/members)
+[![Issues](https://img.shields.io/github/issues/rajumuke-dev/ebook-explainer)](https://github.com/rajumuke-dev/ebook-explainer/issues)
 
 Drop in any technical ebook (PDF or EPUB). Each chapter becomes a story explained as if you were 10: fun analogies, cartoon pictures, a real-life example, a recap and a quiz. You can **read** it, **listen** to it, or do both.
 
@@ -49,3 +51,14 @@ For faster pictures and a more natural voice, open **Settings (⌘,)**, switch t
 
 ## Contributing and security
 Fork, branch, and open a Pull Request; see [CONTRIBUTING.md](CONTRIBUTING.md). Report vulnerabilities privately per [SECURITY.md](SECURITY.md). Licensed under [MIT](LICENSE).
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#rajumuke-dev/ebook-explainer&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=rajumuke-dev/ebook-explainer&type=Date&theme=dark" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=rajumuke-dev/ebook-explainer&type=Date" />
+  </picture>
+</a>
+
+If you find this project useful, please ⭐ star the repo, it helps others discover it.
